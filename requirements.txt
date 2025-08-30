@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+pdfplumber
+fpdf
+jinja2
+python-dotenv
+
+# LangChain + LLMs
+langchain
+langchain-community
+langchain-huggingface
+transformers
+sentence-transformers
+faiss-cpu
+
+# Optional for local LLMs
+ollama
