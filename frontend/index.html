@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Builder AI</h1>
+    <form id="resumeForm">
+      <label for="resumeFile">Upload Resume (PDF):</label>
+      <input type="file" id="resumeFile" name="resumeFile" accept="application/pdf" required>
+
+      <label for="jobUrl">Job Description URL:</label>
+      <input type="url" id="jobUrl" name="jobUrl" placeholder="https://example.com/job" required>
+
+      <button type="submit">Generate Resume</button>
+    </form>
+
+    <div id="output">
+      <h2>Results</h2>
+      <p><strong>ATS Score:</strong> <span id="atsScore"></span></p>
+      <pre id="resumePreview"></pre>
+      <a id="downloadLink" href="#" target="_blank" style="display:none;">Download Resume</a>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

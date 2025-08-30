@@ -1,10 +1,14 @@
 fastapi
 uvicorn
+
 requests
 beautifulsoup4
+
 pdfplumber
 fpdf
+
 jinja2
+weasyprint
 python-dotenv
 
 # LangChain + LLMs
@@ -16,4 +20,8 @@ sentence-transformers
 faiss-cpu
 
 # Optional for local LLMs
-ollama
+huggingface_hub 
+langchain 
+langchain-huggingface
+
+python-multipart
